@@ -24,7 +24,7 @@ pipeline{
                 }
             }
         post{
-            sucess{
+            success{
                 echo('SUCESS: CI pipeline completed successfully')
             }
             failure{
