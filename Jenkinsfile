@@ -13,7 +13,7 @@ pipeline{
             stage('build & excute script'){
                 steps{
                     echo('running first.py')
-                    bat('python first.py')
+                    bat('C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe first.py')
                }
             }
             stage('code stability check'){
